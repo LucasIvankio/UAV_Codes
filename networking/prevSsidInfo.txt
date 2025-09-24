@@ -1,0 +1,5 @@
+If modifying this file, do not add any spaces after the name or number, the number must be 4 digits long,
+	and do not modify anything left of the =
+DEVICE_NAME=SkillsHubRobot01
+TEAMNUMBER=1234
+SSID_PASSPHRASE=password01
